@@ -48,6 +48,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'portfolio',
+    'jazzmin',
+    
 ]
 
 MIDDLEWARE = [
@@ -151,4 +153,22 @@ DEFAULT_FROM_EMAIL = "abdulrahimdra@gmail.com"
 CONTACT_EMAIL = "abdulrahimdra@gmail.com"                  
 
 GMAIL_USER = "abdulrahimdra@gmail.com"                
-GMAIL_APP_PASSWORD = "hslgyqwgakuitsjy"      
+GMAIL_APP_PASSWORD = "hslgyqwgakuitsjy"    
+
+JAZZMIN_SETTINGS = {
+    "site_title": "A. Abdulrahim Admin",
+    "site_header": "A. ABDULRAHIM",
+    "site_brand": "A.",
+    "welcome_sign": "Welcome to Abdulrahim Portfolio",
+    "copyright": "Abdulrahim Portfolio",
+    "show_sidebar": True,
+    "navigation_expanded": True,
+}
+
+JAZZMIN_UI_TWEAKS = {
+    "theme": "darkly",
+    "navbar": "navbar-dark",
+    "sidebar": "sidebar-dark-primary",
+    "brand_colour": "navbar-dark",
+    "accent": "accent-primary",
+}  
