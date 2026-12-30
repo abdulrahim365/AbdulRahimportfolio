@@ -1,0 +1,27 @@
+# 2. Add the important lines into the file
+@"
+# Environment variables (VERY IMPORTANT)
+.env
+
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Django
+db.sqlite3
+*.log
+media/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+"@ | Set-Content -Path .gitignore -Encoding UTF8
